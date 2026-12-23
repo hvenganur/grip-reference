@@ -1,0 +1,8 @@
+{
+  "title": "GRIP reference implementation: Reliable and governed integration of IIoT predictive-maintenance alerts into cloud ERP systems",
+  "upload_type": "software",
+  "description": "Reference implementation, discrete-event simulation, unit tests, evaluation, statistics and sensitivity scripts, raw results and figure sources accompanying the article 'Reliable and Governed Integration of Industrial IoT Predictive Maintenance Alerts into Cloud ERP Systems'.",
+  "creators": [{"name": "Venganur, Himabindu", "orcid": "0009-0005-4890-3799"}],
+  "license": "MIT",
+  "keywords": ["Industrial IoT", "predictive maintenance", "ERP", "event-driven integration", "idempotency", "alarm management", "human-in-the-loop"]
+}
