@@ -1,0 +1,95 @@
+{
+  "rows": [
+    {
+      "k": 1,
+      "missed": 5,
+      "false": 2700,
+      "dups": 3,
+      "wasted": 6939900,
+      "lat": 72.46008554229809,
+      "b2_missed": 5
+    },
+    {
+      "k": 2,
+      "missed": 5,
+      "false": 401,
+      "dups": 3,
+      "wasted": 1998600,
+      "lat": 82.32603266764765,
+      "b2_missed": 5
+    },
+    {
+      "k": 3,
+      "missed": 5,
+      "false": 392,
+      "dups": 1,
+      "wasted": 1835200,
+      "lat": 87.8105575498907,
+      "b2_missed": 5
+    },
+    {
+      "k": 4,
+      "missed": 6,
+      "false": 377,
+      "dups": 1,
+      "wasted": 1998850,
+      "lat": 95.11326679659597,
+      "b2_missed": 5
+    },
+    {
+      "k": 5,
+      "missed": 6,
+      "false": 317,
+      "dups": 1,
+      "wasted": 1834400,
+      "lat": 97.04189021131256,
+      "b2_missed": 5
+    },
+    {
+      "k": 6,
+      "missed": 6,
+      "false": 240,
+      "dups": 1,
+      "wasted": 1091100,
+      "lat": 105.79695311877222,
+      "b2_missed": 5
+    },
+    {
+      "k": 7,
+      "missed": 5,
+      "false": 137,
+      "dups": 2,
+      "wasted": 736600,
+      "lat": 106.01797742394372,
+      "b2_missed": 5
+    },
+    {
+      "k": 8,
+      "missed": 5,
+      "false": 61,
+      "dups": 2,
+      "wasted": 338800,
+      "lat": 108.23837613395338,
+      "b2_missed": 5
+    },
+    {
+      "k": 9,
+      "missed": 5,
+      "false": 16,
+      "dups": 1,
+      "wasted": 78550,
+      "lat": 114.32271746429512,
+      "b2_missed": 5
+    },
+    {
+      "k": 10,
+      "missed": 5,
+      "false": 3,
+      "dups": 1,
+      "wasted": 1400,
+      "lat": 110.54029897205358,
+      "b2_missed": 5
+    }
+  ],
+  "chosen_k": 10
+}
